@@ -1,0 +1,108 @@
+/* =========================================================================
+   [VISUAL ARCHITECTURE] Shared Token Matrix & Typography Tiers
+   ========================================================================= */
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #030305;
+    color: #EFF1F5;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent; /* Eliminates tap flicker on mobile */
+}
+
+.font-hud {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Fluid Blueprint Grid for Mobile Retinas */
+.blueprint-canvas {
+    background-size: 40px 40px; /* Scaled down slightly for mobile screen density */
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.005) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255, 255, 255, 0.005) 1px, transparent 1px);
+}
+
+.neon-glow-btn {
+    box-shadow: 0 4px 15px rgba(6, 182, 212, 0.15);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.neon-glow-btn:active { /* Swapped from hover to active state for touchscreen response */
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.35);
+    transform: scale(0.98);
+}
+
+.tech-line {
+    background: linear-gradient(90deg, rgba(6, 182, 212, 0.2) 0%, rgba(6, 182, 212, 0) 100%);
+}
+
+.profile-border-glow {
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::-webkit-scrollbar { width: 2px; } /* Ultra-thin scrollbar layout for mobile viewports */
+::-webkit-scrollbar-track { background: #030305; }
+::-webkit-scrollbar-thumb { background: #1e293b; }
+
+/* =========================================================================
+   [QUANTUM SYSTEM LOADER] Mobile Optimized Hydrogen Atom & Page Reveal Matrix
+   ========================================================================= */
+
+#system-quantum-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #030305;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform-origin: top right;
+    will-change: transform, opacity; /* Signals browser GPU to prep for layer splitting */
+}
+
+/* Continuous Electron Rotation */
+@keyframes spin-electron {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.animate-electron-orbit {
+    animation: spin-electron 1.8s linear infinite; /* Accelerated slightly for snap on mobile */
+}
+
+/* Mobile Escape Command Mechanics */
+.electron-escape-active {
+    animation: none !important;
+    transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.6s linear !important;
+    position: fixed !important;
+    z-index: 10000 !important;
+    top: 0 !important;
+    left: 0 !important;
+    margin: 0 !important;
+    will-change: transform;
+}
+
+/* 3D Hardware Accelerated Page Turn Physics for Smooth Mobile Rendering */
+@keyframes structural-page-peel-mobile {
+    0% {
+        transform: translate3d(0, 0, 0) skewX(0deg) scale(1);
+        opacity: 1;
+        border-bottom-left-radius: 0px;
+    }
+    30% {
+        border-bottom-left-radius: 40px;
+    }
+    100% {
+        transform: translate3d(120%, -120%, 0) skewX(-15deg) scale(0.5);
+        opacity: 0;
+        border-bottom-left-radius: 400px;
+    }
+}
+
+.execute-page-peel {
+    animation: structural-page-peel-mobile 1.2s cubic-bezier(0.66, 0, 0.34, 1) forwards;
+    pointer-events: none;
+}
